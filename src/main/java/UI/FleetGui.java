@@ -609,8 +609,9 @@ public class FleetGui extends JFrame {
                     rental = new FullInsuranceDecorator(rental);
                 }
 
+                double finalCost = Vehicle.roundPrice(rental.getCost());
                 String msg = String.format("%s%n%nVégösszeg: %,.0f Ft",
-                        rental.getDescription(), rental.getCost());
+                        rental.getDescription(), finalCost);
                 JOptionPane.showMessageDialog(this, msg, "Bérleti díj összegzés", JOptionPane.INFORMATION_MESSAGE);
             } catch (VehicleNotFoundException | IllegalArgumentException ex) {
                 JOptionPane.showMessageDialog(this, ex.getMessage(), "Hiba", JOptionPane.ERROR_MESSAGE);

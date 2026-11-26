@@ -63,7 +63,7 @@ public class FleetService {
             throw new IllegalArgumentException("A bérlési napok számának pozitívnak kell lennie.");
         }
         Vehicle vehicle = findByLicensePlate(licensePlate);
-        return pricingStrategy.calculateTotal(vehicle, days);
+        return Vehicle.roundPrice(pricingStrategy.calculateTotal(vehicle, days));
     }
 
     // Alapértelmezett rendezés Comparable<Vehicle> alapján (rendszám szerint)
@@ -130,4 +130,5 @@ public class FleetService {
         vehicle.setBaseDailyRate(newBaseDailyRate);
         vehicle.setEquipmentLevel(newEquipmentLevel);
     }
+
 }

@@ -65,6 +65,11 @@ public abstract class Vehicle implements Comparable<Vehicle> {
         }
         this.equipmentLevel = equipmentLevel;
     }
+    public static final double ROUNDING_STEP = 100.0; // Igény szerint 500.0 vagy 1000.0
+
+    public static double roundPrice(double amount) {
+        return Math.round(amount / ROUNDING_STEP) * ROUNDING_STEP;
+    }
 
     public abstract double calculateDailyRate();
 

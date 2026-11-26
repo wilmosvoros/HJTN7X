@@ -199,9 +199,10 @@ public class ConsoleMenu {
                 rental = new FullInsuranceDecorator(rental);
             }
 
+            double finalCost = Vehicle.roundPrice(rental.getCost());
             System.out.println("\n--- Bérleti díj összegzés ---");
             System.out.println(rental.getDescription());
-            System.out.printf("Végösszeg: %,.0f Ft%n", rental.getCost());
+            System.out.printf("Végösszeg: %,.0f Ft%n", finalCost);
         } catch (VehicleNotFoundException | IllegalArgumentException ex) {
             System.out.println("Hiba: " + ex.getMessage());
         }
