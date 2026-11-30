@@ -1,3 +1,9 @@
+///
+///
+/// Ne vegye kérem ezt figyelembe, csak a tesztelést egyszerűsítettem vele
+///
+///
+
 package UI;
 
 import Decorator.BaseRental;

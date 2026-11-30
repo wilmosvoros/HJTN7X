@@ -31,7 +31,7 @@ HJTN7X/
 │           ├── Persistence/      # CSV adattárolás (Repository)
 │           ├── Service/          # Üzleti logika (FleetService)
 │           ├── Strategy/         # Díjszámítási stratégiák (Strategy minta)
-│           ├── UI/               # Konzolos menü és Swing GUI
+│           ├── UI/               # Konzolos menü (és Swing GUI, Ne vegye figyelembe a GUI-t)
 │           ├── Vehicle_P/        # Domain modell (Vehicle, Car, Bus, Truck, EquipmentLevel)
 │           └── Main.java         # Belépési pont
 ├── .gitignore
